@@ -8,3 +8,5 @@ Divided by main subject, the subjects can, most likely will and to some degree s
 
 ## Sensors
 [How phone batteries measure the weather](http://opensignal.com/reports/battery-temperature-weather/)
+
+[The National Weather Sensor Grid: a large-scale cyber-sensor infrastructure for environmental monitoring](http://inderscience.metapress.com/content/k62q3357015j5617/)
