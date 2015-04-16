@@ -1,0 +1,7 @@
+# Candidates
+Divided by main subject, the subjects can, most likely will and to some degree should overlap:
+
+## Solar panels
+[A Method for MPPT Control While Searching for Parameters Corresponding to Weather Conditions for PV Generation Systems](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1667903)
+
+[Predicting solar generation from weather forecasts using machine learning](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6102379)
